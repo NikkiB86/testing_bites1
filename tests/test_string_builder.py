@@ -1,9 +1,14 @@
 from lib.string_builder import *
 
-def string_builder():
-    name = StringBuilder("Nicole")
+def test_string_builder():
+    name = StringBuilder()
     name.add("hey")
-    name.size(10)
-    result = name.output
 
-    assert result == 22
+    assert name.output() == "hey"
+
+def test_string_builder_size():
+    name = StringBuilder()
+    name.add("hey")
+
+    assert name.size() == 3
+
